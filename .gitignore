@@ -1,0 +1,31 @@
+# 编译产物 / 发布包（绿色版 229MB，切勿提交）
+bin/
+obj/
+publish/
+
+# IDE / 编辑器
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# WorkBuddy 项目数据（个人工作日志，不公开）
+.workbuddy/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 日志 / 调试符号
+*.log
+*.pdb
+
+# NuGet
+*.nupkg
+packages/
+
+# 运行缓存
+*.cache

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1">
+  <assemblyIdentity version="1.0.0.0" name="DesktopFence.app" />
+
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+      <!-- 多屏底座：声明 Per-Monitor DPI 感知 V2。
+           PerMonitorV2 让窗口在每块缩放率不同的显示器上都能正确渲染，
+           并使 WPF 的坐标以设备无关单位(DIP)工作——这是后续跨屏拖动、
+           位置保存的前提。若系统不支持 V2，则回退到 PerMonitor。 -->
+      <dpiAwareness xmlns="http://schemas.microsoft.com/SMI/2016/WindowsSettings">PerMonitorV2,PerMonitor</dpiAwareness>
+      <dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true/pm</dpiAware>
+    </windowsSettings>
+  </application>
+</assembly>
