@@ -1,6 +1,17 @@
 # DesktopFence · 多屏桌面分区整理工具
 
+![Version](https://img.shields.io/badge/version-v1.0.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey)
+![.NET](https://img.shields.io/badge/.NET-8.0-purple)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 一个专注于**多显示器场景**的 Windows 桌面整理工具。把桌面图标收进可自由摆放的半透明分区里，支持跨屏拖动、各屏独立布局、位置记忆——让多屏办公桌保持整洁，同时兼顾单屏用户。
+
+## 界面预览
+
+![近全透明分区演示](docs/screenshots/feature-transparent.png)
+
+> 分区底板约 94% 透明，壁纸始终清晰可见；鼠标移入时只有最上方标题栏淡入显现，可拖动、新建、删除，移开后自动隐去。
 
 ## 为什么做这个
 
@@ -28,7 +39,7 @@
 
 ### 方式一：绿色版（推荐，无需安装）
 
-1. 从 [Releases](../../releases) 下载 `DesktopFence绿色版.zip` 并解压；
+1. 从 [Releases](../../releases/latest) 下载最新的 `DesktopFence-v1.0.0.zip` 并解压；
 2. 双击文件夹里的 **「启动程序.bat」** 即可运行，不需要安装 .NET 或任何依赖；
 3. 首次打开会扫描桌面并创建一个默认分区，之后按需新建分区、拖动归类即可。
 

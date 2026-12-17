@@ -8,6 +8,16 @@
     <UseWPF>true</UseWPF>
     <UseWindowsForms>true</UseWindowsForms>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- 版本信息：V1.0.0 正式版 -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+    <AssemblyTitle>DesktopFence 多屏桌面分区整理工具</AssemblyTitle>
+    <Product>DesktopFence</Product>
+    <Company>huang</Company>
+    <Description>专注多显示器的 Windows 桌面分区整理工具</Description>
+    <Copyright>Copyright © 2026 huang</Copyright>
   </PropertyGroup>
 
 </Project>
